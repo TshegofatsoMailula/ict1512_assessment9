@@ -9,4 +9,10 @@
 
       Filename: project09-01b.js
 */
-
+document.addEventListener("DOMContentLoaded", function () {
+      let query = location.search.slice(1);
+      query = query.replace(/\+/g, " ");
+      query = decodeURIComponent(query);
+      let cardFields = query.split("&");
+      console.log(cardFields);
+});
